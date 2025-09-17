@@ -1,0 +1,32 @@
+{
+  "name": "@lichess-org/vosk-browser",
+  "version": "0.0.3",
+  "description": "Fork of ccoreilly's vosk-browser v0.0.8",
+  "main": "./dist/vosk.wasm.js",
+  "module": "./dist/vosk.wasm.js",
+  "scripts": {
+    "build": "node build.mjs && pnpm tsc",
+    "clean": "rm -f ./dist/vosk.*.*"
+  },
+  "keywords": [
+    "kaldi",
+    "vosk",
+    "wasm",
+    "asr",
+    "stt"
+  ],
+  "author": "Ciaran O'Reilly <ciaran@oreilly.cat>",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/lichess-org/vosk-browser.git"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "uuid": "11.1.0"
+  },
+  "devDependencies": {
+    "@types/uuid": "^8.3.4",
+    "esbuild": "^0.25.5",
+    "typescript": "^5.8.3"
+  }
+}

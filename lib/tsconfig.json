@@ -1,0 +1,17 @@
+{
+  "files": [ "src/vosk.wasm.ts" ],
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "ES2020",
+    "lib": [ "DOM", "ES2020" ],
+    "declaration": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "strictPropertyInitialization": false,
+    "emitDeclarationOnly": true,
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+  }
+}
